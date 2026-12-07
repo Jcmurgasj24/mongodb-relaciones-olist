@@ -1,6 +1,7 @@
 # Relaciones en MongoDB con el conjunto Olist
 
 Proyecto Personal correspondiente a Relaciones en MongoDB
+
 ## Objetivo
 
 Practicar relaciones entre colecciones de MongoDB mediante agregaciones con `$lookup`, `$unwind`, `$match`, `$group` y otras etapas, usando el conjunto Brazilian E-Commerce Public Dataset by Olist.
@@ -8,7 +9,7 @@ Practicar relaciones entre colecciones de MongoDB mediante agregaciones con `$lo
 ## Contenido
 
 - `docs/`: informe académico en PDF con el desarrollo, resultados, limitaciones y referencias.
-- `queries/`: pipelines de agregación reproducibles. Se añadirán en el siguiente paso.
+- `queries/`: quince pipelines de agregación en formatos `.js` (ejecutable en mongosh) y `.txt` (lectura directa), además de un índice de consultas.
 - `evidence/`: capturas seleccionadas de MongoDB Compass.
 - `data/`: instrucciones para obtener los datos; los archivos de datos no se incluyen en este repositorio.
 
@@ -24,7 +25,7 @@ El conjunto se obtiene desde [Kaggle: Brazilian E-Commerce Public Dataset by Oli
 
 ## Ejecución
 
-Las instrucciones y los scripts de consulta se documentarán aquí al añadir las pipelines reproducibles.
+Selecciona la base de datos `Brazilian_ECommerce_Public_Dataset_by_Olist` en Compass o `mongosh`. Consulta `queries/README.md` para ver el índice, las instrucciones de ejecución y las limitaciones. Abre el archivo `.js` del ejercicio y ejecútalo; las consultas incluyen límites de muestra que puedes retirar si necesitas el resultado completo.
 
 ## Consideraciones sobre los resultados
 
