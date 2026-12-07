@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Datos de origen y exportaciones locales
+*.csv
+*.json
+*.bson
+*.dump
+/data/*
+!/data/README.md
+
+# Credenciales y configuración local
+.env
+.env.*
+!.env.example
+*connection-string*
+
+# Temporales
+*.log
+*.tmp
+*.swp
