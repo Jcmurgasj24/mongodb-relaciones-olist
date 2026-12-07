@@ -1,7 +1,6 @@
 # Relaciones en MongoDB con el conjunto Olist
 
-Proyecto académico correspondiente a la actividad **05.02. Actividad Relaciones en MongoDB** del Máster Universitario en Análisis de Datos Masivos (Big Data), Universidad Europea de Madrid.
-
+Proyecto Personal correspondiente a Relaciones en MongoDB
 ## Objetivo
 
 Practicar relaciones entre colecciones de MongoDB mediante agregaciones con `$lookup`, `$unwind`, `$match`, `$group` y otras etapas, usando el conjunto Brazilian E-Commerce Public Dataset by Olist.
